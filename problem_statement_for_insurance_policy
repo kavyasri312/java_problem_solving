@@ -1,0 +1,52 @@
+#Insurance Policy Registration & Status Management System
+
+An insurance company wants to automate basic policy enrollment. Write a program to create a policy profile where different levels of details are initialized during object creation and values can be safely updated only through controlled inputs.
+
+The program should:
+
+Create a class named InsurancePolicy to store:
+Customer Name
+Policy Type
+Policy Amount
+Approved Amount
+Policy Status
+
+The class should support different levels of profile creation using multiple constructors, and when a new policy is created, the program should display a message confirming that the policy record has been created.
+
+Provide a menu to perform the following operations:
+Update Approved Amount
+Change Policy Status
+View Policy Summary
+Exit the program
+
+Policy amount and approved amount must always be valid values.
+If invalid values are entered, the program should display an appropriate message and should not update the stored values.
+
+The program should continue to run and allow multiple operations until the user chooses to exit.
+
+Expected Input & Output
+Example Scenario – Policy Summary
+
+Input (User Interaction)
+Enter Customer Name: Kavitha
+Enter Policy Type: Health Insurance
+Enter Policy Amount: 150000
+
+--- Menu ---
+1. Update Approved Amount
+2. Change Policy Status
+3. View Summary
+4. Exit
+
+Enter choice: 3
+
+Output
+Policy Profile Created
+
+Policy Summary
+Customer: Kavitha
+Policy Type: Health Insurance
+Policy Amount: 150000.0
+Approved Amount: 0.0
+Policy Status: Pending
+
