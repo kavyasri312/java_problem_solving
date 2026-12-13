@@ -1,0 +1,57 @@
+ #Store Employee Sales Tracking & Performance Result System
+
+A retail chain wants to maintain employee sales performance records. Write a program to store employee details and repeatedly accept daily sales amounts, calculate performance results, and generate a summary using a structured class design.
+
+The program should:
+
+Create a base class named SalesEmployee to store:
+Employee Name
+Employee ID
+
+Create a derived class named PerformanceEmployee to store:
+List of Sales Entries
+Total Sales
+Average Sales
+Performance Grade
+
+The program should allow repeated entry of multiple sales amounts and display a message when the performance profile is generated.
+
+Provide a menu to perform the following operations:
+Add Sales Entry
+Recalculate Performance Result
+View Performance Summary
+Exit the program
+
+If an invalid sales amount is entered, the program should display an appropriate message and should not update stored values.
+
+The program should continue to run and allow multiple operations until the user chooses to exit.
+
+Expected Input & Output
+Example Scenario – Performance Summary
+
+Input (User Interaction)
+Enter Employee Name: Tejas
+Enter Employee ID: 112
+
+--- Menu ---
+1. Add Sales
+2. Recalculate Result
+3. View Summary
+4. Exit
+
+Enter choice: 1
+Enter Sales Amount: 12000
+Enter choice: 1
+Enter Sales Amount: 15000
+Enter choice: 2
+Enter choice: 3
+
+Output
+Performance Profile Created
+
+Performance Summary
+Employee: Tejas
+Employee ID: 112
+Total Sales: 27000.0
+Average Sales: 13500.0
+Performance Grade: Good
